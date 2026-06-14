@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+input/
+output/
+.streamlit/secrets.toml
+portfolio.json
+.lease_cache/
+.playwright-mcp/
+*.png
+*.jpg
+*.jpeg
+*.tiff
